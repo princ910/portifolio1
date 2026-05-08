@@ -1,0 +1,150 @@
+# index.html
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prince Portfolio</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <header>
+    <nav>
+      <h1 class="logo">Prince</h1>
+
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h2>Hello, I'm</h2>
+      <h1>Prince</h1>
+      <p>
+        Full Stack Developer specialized in Node.js, Express,
+        MySQL and modern web applications.
+      </p>
+
+      <div class="buttons">
+        <button onclick="scrollToProjects()">View Projects</button>
+        <button class="secondary">Contact Me</button>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <div class="circle">P</div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <h2>About Me</h2>
+
+    <p>
+      I am passionate about creating backend systems,
+      secure APIs, and modern responsive websites.
+      I enjoy building scalable systems and learning
+      cybersecurity and software engineering.
+    </p>
+
+    <div class="about-cards">
+      <div class="card">
+        <h3>10+</h3>
+        <p>Projects</p>
+      </div>
+
+      <div class="card">
+        <h3>Full Stack</h3>
+        <p>Development</p>
+      </div>
+
+      <div class="card">
+        <h3>API</h3>
+        <p>Integration</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills" id="skills">
+    <h2>Skills</h2>
+
+    <div class="skills-container">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Node.js</div>
+      <div class="skill">Express.js</div>
+      <div class="skill">MySQL</div>
+      <div class="skill">REST APIs</div>
+      <div class="skill">JWT Auth</div>
+      <div class="skill">Cybersecurity</div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects" id="projects">
+    <h2>Projects</h2>
+
+    <div class="project-container">
+
+      <div class="project-card">
+        <h3>School Management System</h3>
+        <p>
+          Complete backend and frontend system for
+          student management, authentication and payments.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <h3>Transport Website</h3>
+        <p>
+          Modern transport website with responsive design
+          and premium interface.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <h3>Authentication API</h3>
+        <p>
+          Secure authentication API using JWT,
+          hashed passwords and protected routes.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message"></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Prince Portfolio | All Rights Reserved</p>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
+
+
